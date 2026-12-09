@@ -14,13 +14,6 @@
 
 I build practical software and experiments around **Python, Linux, OpenWrt, and Android** — from small developer tools to firmware and automation. I like understanding what sits beneath the interface, then making it easier to use.
 
-## Signals from this layer
-
-- **[ClipPy](https://github.com/Xperimental-lain/ClipPy)** — tools for loading, processing, and analyzing video data with Python.
-- **[openwrt-idu-build](https://github.com/Xperimental-lain/openwrt-idu-build)** — an OpenWrt IDU build workflow using GitHub Actions.
-- **[AF-Customisation](https://github.com/Xperimental-lain/AF-Customisation)** — notes and customizations for AF.
-- **[MoCI](https://github.com/Xperimental-lain/MoCI)** — a forked configuration interface for OpenWrt.
-
 ## Working across layers
 
 `Python` · `Shell` · `JavaScript` · `Linux` · `OpenWrt` · `Android`
