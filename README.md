@@ -1,27 +1,27 @@
 <div align="center">
 
+<img src="lain-banner.svg/lain-banner.svg" width="100%" alt="Layer 01 — a quiet Wired inspired signal banner" />
+
 # 𝙻𝙰𝙸𝙽 — Xperimental-lain
 
-**The Wired is just another layer.**
+**A quiet signal in a connected world.**
 
-`connection: established · layer: 01 · signal: online`
+`status: online · layer: 01`
 
 </div>
-
-> “Who are you connected to?”
 
 ## About me
 
 I build practical software and experiments around **Python, Linux, OpenWrt, and Android** — from small developer tools to firmware and automation. I like understanding what sits beneath the interface, then making it easier to use.
 
-## Working across layers
+## Tools & systems
 
-`Python` · `Shell` · `JavaScript` · `Linux` · `OpenWrt` · `Android`
+`C` · `C++` · `Python` · `Shell` · `Linux` · `OpenWrt`
 
 <div align="center">
 
 ---
 
-<sub>NO ROOM FOR BUGS IN THE WIRED · PRESENT DAY, PRESENT TIME</sub>
+<sub>SIGNAL STABLE · LAYER 01</sub>
 
 </div>
