@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Xperimental-lain/Xperimental-lain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 𝙻𝙰𝙸𝙽 — Xperimental-lain
 
-Here are some ideas to get you started:
+**The Wired is just another layer.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`connection: established · layer: 01 · signal: online`
+
+</div>
+
+> “Who are you connected to?”
+
+## About me
+
+I build practical software and experiments around **Python, Linux, OpenWrt, and Android** — from small developer tools to firmware and automation. I like understanding what sits beneath the interface, then making it easier to use.
+
+## Signals from this layer
+
+- **[ClipPy](https://github.com/Xperimental-lain/ClipPy)** — tools for loading, processing, and analyzing video data with Python.
+- **[openwrt-idu-build](https://github.com/Xperimental-lain/openwrt-idu-build)** — an OpenWrt IDU build workflow using GitHub Actions.
+- **[AF-Customisation](https://github.com/Xperimental-lain/AF-Customisation)** — notes and customizations for AF.
+- **[MoCI](https://github.com/Xperimental-lain/MoCI)** — a forked configuration interface for OpenWrt.
+
+## Working across layers
+
+`Python` · `Shell` · `JavaScript` · `Linux` · `OpenWrt` · `Android`
+
+<div align="center">
+
+---
+
+<sub>NO ROOM FOR BUGS IN THE WIRED · PRESENT DAY, PRESENT TIME</sub>
+
+</div>
